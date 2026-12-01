@@ -12,11 +12,11 @@ Os projetos foram desenvolvidos em ambientes controlados com foco em Blue Team, 
 
 ## ⭐ Projetos em Destaque
 
-| Projeto | Foco técnico |
-|---|---|
-| [MAC Flooding + Port Security](./03-network-security/mac-flooding-port-security-lab) | Segurança de redes em camada 2, mitigação e resposta a incidentes |
-| [SSH Brute Force — Cisco IOS](./03-network-security/ssh-bruteforce-cisco-lab) | Hardening, ACL e defesa em profundidade |
-| [Detecção de Força Bruta — Wazuh](./01-blue-team/blue-team-brute-force-detection-wazuh) | Monitoramento de eventos Windows e análise de alertas |
+| Projeto | Foco técnico | Acessar laboratório |
+|---|---|:---:|
+| [MAC Flooding + Port Security](./03-network-security/mac-flooding-port-security-lab) | Segurança de redes em camada 2, mitigação e resposta a incidentes | [![LAB](https://img.shields.io/badge/LAB-059669?style=flat-square&logo=github&logoColor=white)](./03-network-security/mac-flooding-port-security-lab) |
+| [SSH Brute Force — Cisco IOS](./03-network-security/ssh-bruteforce-cisco-lab) | Hardening, ACL e defesa em profundidade | [![LAB](https://img.shields.io/badge/LAB-059669?style=flat-square&logo=github&logoColor=white)](./03-network-security/ssh-bruteforce-cisco-lab) |
+| [Detecção de Força Bruta — Wazuh](./01-blue-team/blue-team-brute-force-detection-wazuh) | Monitoramento de eventos Windows e análise de alertas | [![LAB](https://img.shields.io/badge/LAB-2563EB?style=flat-square&logo=github&logoColor=white)](./01-blue-team/blue-team-brute-force-detection-wazuh) |
 
 ---
 
@@ -34,43 +34,43 @@ Os projetos foram desenvolvidos em ambientes controlados com foco em Blue Team, 
 
 # 🛡️ 01 — Blue Team
 
-| Laboratório | Foco Técnico |
-|---|---|
-| 🔍 [Wazuh SIEM — Brute Force Detection](./01-blue-team/blue-team-brute-force-detection-wazuh) | SIEM, logs, brute force e análise de eventos |
+| Laboratório | Foco Técnico | Acessar laboratório |
+|---|---|:---:|
+| 🔍 [Wazuh SIEM — Brute Force Detection](./01-blue-team/blue-team-brute-force-detection-wazuh) | SIEM, logs, brute force e análise de eventos | [![LAB](https://img.shields.io/badge/LAB-2563EB?style=flat-square&logo=github&logoColor=white)](./01-blue-team/blue-team-brute-force-detection-wazuh) |
 
 ---
 
 # 📊 02 — Vulnerability Management
 
-| Laboratório | Foco Técnico |
-|---|---|
-| 📈 [OpenVAS vs Nmap — Vulnerability Assessment](./02-vulnerability-management/openvas-vs-nmap-vulnerability-assessment) | Vulnerability Assessment, CVSS e análise de risco |
+| Laboratório | Foco Técnico | Acessar laboratório |
+|---|---|:---:|
+| 📈 [OpenVAS vs Nmap — Vulnerability Assessment](./02-vulnerability-management/openvas-vs-nmap-vulnerability-assessment) | Vulnerability Assessment, CVSS e análise de risco | [![LAB](https://img.shields.io/badge/LAB-9333EA?style=flat-square&logo=github&logoColor=white)](./02-vulnerability-management/openvas-vs-nmap-vulnerability-assessment) |
 
 ---
 
 # 🌐 03 — Network Security
 
-| Laboratório | Foco Técnico |
-|---|---|
-| 🚨 [MAC Flooding + Port Security](./03-network-security/mac-flooding-port-security-lab) | Segurança Layer 2, mitigação e resposta a incidentes |
-| 🔥 [SSH Brute Force Cisco IOS](./03-network-security/ssh-bruteforce-cisco-lab) | Hardening, ACL, brute force e Defense in Depth |
+| Laboratório | Foco Técnico | Acessar laboratório |
+|---|---|:---:|
+| 🚨 [MAC Flooding + Port Security](./03-network-security/mac-flooding-port-security-lab) | Segurança Layer 2, mitigação e resposta a incidentes | [![LAB](https://img.shields.io/badge/LAB-059669?style=flat-square&logo=github&logoColor=white)](./03-network-security/mac-flooding-port-security-lab) |
+| 🔥 [SSH Brute Force Cisco IOS](./03-network-security/ssh-bruteforce-cisco-lab) | Hardening, ACL, brute force e Defense in Depth | [![LAB](https://img.shields.io/badge/LAB-059669?style=flat-square&logo=github&logoColor=white)](./03-network-security/ssh-bruteforce-cisco-lab) |
 
 ---
 
 # 🌍 04 — Web Security
 
-| Laboratório | Foco Técnico |
-|---|---|
-| 🔓 [Broken Access Control](./04-web-security/web-pentest-broken-access-control) | OWASP, controle de acesso e pentest web |
-| 🌐 [WordPress Pentest](./04-web-security/wordpress-pentest) | WPScan, enumeração e brute force controlado |
+| Laboratório | Foco Técnico | Acessar laboratório |
+|---|---|:---:|
+| 🔓 [Broken Access Control](./04-web-security/web-pentest-broken-access-control) | OWASP, controle de acesso e pentest web | [![LAB](https://img.shields.io/badge/LAB-EA580C?style=flat-square&logo=github&logoColor=white)](./04-web-security/web-pentest-broken-access-control) |
+| 🌐 [WordPress Pentest](./04-web-security/wordpress-pentest) | WPScan, enumeração e brute force controlado | [![LAB](https://img.shields.io/badge/LAB-EA580C?style=flat-square&logo=github&logoColor=white)](./04-web-security/wordpress-pentest) |
 
 ---
 
 # 💥 05 — Exploitation Labs
 
-| Laboratório | Foco Técnico |
-|---|---|
-| 💣 [EternalBlue — MS17-010](./05-exploitation-labs/eternalblue-ms17-010) | SMB, Metasploit e exploração controlada |
+| Laboratório | Foco Técnico | Acessar laboratório |
+|---|---|:---:|
+| 💣 [EternalBlue — MS17-010](./05-exploitation-labs/eternalblue-ms17-010) | SMB, Metasploit e exploração controlada | [![LAB](https://img.shields.io/badge/LAB-DC2626?style=flat-square&logo=github&logoColor=white)](./05-exploitation-labs/eternalblue-ms17-010) |
 
 ---
 
